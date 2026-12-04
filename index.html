@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal page of B. Sashidhar, B.Tech student at IIT Gandhinagar learning full-stack web development">
+  <title>B. Sashidhar | Student Developer</title>
+</head>
+<body>
+
+  <!-- ===== Header with name and menu ===== -->
+  <header>
+    <h1>Bonda Sashidhar</h1>
+    <p><em>B.Tech Mechanical Engineering student · Aspiring Software Engineer</em></p>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#education">Education</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#goals">Goals</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+
+    <!-- ===== About ===== -->
+    <section id="about">
+      <h2>About me</h2>
+      <figure>
+        <img src="me.jpg
+        " alt="Photo of Bonda Sashidhar" width="200">
+        <figcaption>On campus at IIT Gandhinagar, 2026</figcaption>
+      </figure>
+      <p>
+        Hi! I am <strong>Bonda Sashidhar</strong>, a B.Tech <strong>Mechanical Engineering</strong>
+        student at the <strong>Indian Institute of Technology Gandhinagar</strong> (2025 – 2029).
+      </p>
+      <p>
+        Although my branch is mechanical, I am working towards a career in
+        <em>software engineering</em>. I program in C++ and Python, and right now I am
+        learning <mark>full-stack web development</mark>.
+      </p>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education">
+      <h2>Education</h2>
+      <table border="1">
+        <caption>My education</caption>
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B.Tech, Mechanical Engineering</td>
+            <td>IIT Gandhinagar</td>
+            <td>2025 – 2029</td>
+          </tr>
+          <tr>
+            <td>Class XII (MPC)</td>
+            <td>Tirumala Junior Kalasala, Katheru</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>Class X (CBSE)</td>
+            <td>Ashram Public School, Kakinada</td>
+            <td>2022</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>C++</td><td>Intermediate</td></tr>
+          <tr><td>Python</td><td>Intermediate</td></tr>
+          <tr><td>NumPy, Pandas, Matplotlib</td><td>Comfortable</td></tr>
+          <tr><td>HTML</td><td>Learning</td></tr>
+          <tr><td>Git and GitHub</td><td>Learning</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Tools I use</h3>
+      <ul>
+        <li>VS Code</li>
+        <li>Jupyter Notebook</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+
+    <!-- ===== Goals ===== -->
+    <section id="goals">
+      <h2>My learning plan</h2>
+      <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js and Express</li>
+        <li>MongoDB</li>
+      </ol>
+
+      <details>
+        <summary>Why software engineering?</summary>
+        <p>
+          I enjoy solving problems with code and building things people can use.
+          I want to combine my engineering background with strong software skills.
+        </p>
+      </details>
+    </section>
+
+    <!-- ===== Contact form ===== -->
+    <section id="contact">
+      <h2>Contact me</h2>
+      <!-- action="#" because there is no server yet -->
+      <form action="#" method="POST">
+
+        <label for="cname">Your name</label><br>
+        <input type="text" id="cname" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="cemail">Your email</label><br>
+        <input type="email" id="cemail" name="email" placeholder="name@example.com" required><br><br>
+
+        <label for="topic">Topic</label><br>
+        <select id="topic" name="topic">
+          <option value="project">Project</option>
+          <option value="internship">Internship</option>
+          <option value="other">Other</option>
+        </select><br><br>
+
+        <p>How did you find me?</p>
+        <input type="radio" id="f1" name="found" value="linkedin">
+        <label for="f1">LinkedIn</label>
+        <input type="radio" id="f2" name="found" value="github">
+        <label for="f2">GitHub</label>
+        <input type="radio" id="f3" name="found" value="friend">
+        <label for="f3">A friend</label><br><br>
+
+        <label for="msg">Message</label><br>
+        <textarea id="msg" name="message" rows="5" cols="40" placeholder="Write your message here"></textarea><br><br>
+
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <hr>
+    <p>
+      &copy; 2026 Bonda Sashidhar ·
+      <a href="mailto:bonda.sashidhar@iitgn.ac.in">Email</a> ·
+      <a href="https://github.com/Bonda-Sashidhar" target="_blank">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/sashidhar-iitgn" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+
+</body>
+</html>
